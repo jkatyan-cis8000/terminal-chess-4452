@@ -1,0 +1,18 @@
+# Config - Pieces
+
+"""Unicode piece symbols for the chess game."""
+
+PIECE_SYMBOLS = {
+    'white_pawn': '♙',
+    'white_knight': '♘',
+    'white_bishop': '♗',
+    'white_rook': '♖',
+    'white_queen': '♕',
+    'white_king': '♔',
+    'black_pawn': '♟',
+    'black_knight': '♞',
+    'black_bishop': '♝',
+    'black_rook': '♜',
+    'black_queen': '♛',
+    'black_king': '♚',
+}
